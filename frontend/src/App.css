@@ -1,0 +1,20 @@
+/* Simple styling */
+body { font-family: Arial, sans-serif; margin: 20px; background: #a25d5d; }
+.container { max-width: 900px; margin: 0 auto; }
+h1 { margin-bottom: 12px; }
+
+.card { background: #c2c1c1; margin-top: 10px; margin-bottom: 15px; padding: 12px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+
+.form input { width: 95%; padding: 10px; margin-bottom: 8px; border-radius: 4px; border: 1px solid #ccc; }
+
+.emp-table { width: 100%; border-collapse: collapse; margin-top: 12px;  }
+.emp-table th, .emp-table td { border: 1px solid #e6e9ee; padding: 8px; text-align: left; }
+.emp-table th { background: #fafbff; }
+button { padding: 6px 10px; margin-right: 8px; border-radius: 6px; border: none; cursor: pointer; }
+button.danger { background: #ff6b6b; color: #fff; }
+button.secondary { background: #ddd; }
+.top-row { display: flex; gap: 16px; align-items: flex-start; }
+.search-box { width: 260px; margin-top: 10px; }
+.field-error { color: #b00020; font-size: 13px; margin-bottom: 6px; }
+.modal-backdrop { position: fixed; left: 0; top: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.35); display: flex; align-items: center; justify-content: center; }
+.modal { width: 420px; padding: 16px; border-radius: 8px; background: #fff; box-shadow: 0 6px 20px rgba(0,0,0,0.2); }
